@@ -1,0 +1,5 @@
+INSERT INTO papers VALUES(1,'Attention Is All You Need',2017,'attention.pdf'),(2,'Retrieval-Augmented Generation',2020,'rag_lewis.pdf'),(3,'Sentence-BERT',2019,'sbert.pdf');
+INSERT INTO models VALUES(1,1,'Transformer base',65),(2,1,'Transformer big',213),(3,2,'RAG-Token',NULL),(4,2,'RAG-Sequence',NULL),(5,2,'DPR',NULL),(6,3,'SBERT-NLI-base',NULL),(7,3,'SBERT-NLI-large',NULL),(8,3,'InferSent-GloVe',NULL),(9,3,'Universal Sentence Encoder',NULL);
+INSERT INTO results(model_id,dataset,metric,value) VALUES(1,'WMT14 EN-DE','BLEU',27.3),(2,'WMT14 EN-DE','BLEU',28.4),(1,'WMT14 EN-FR','BLEU',38.1),(2,'WMT14 EN-FR','BLEU',41.8),
+(3,'Natural Questions','Exact Match',44.1),(4,'Natural Questions','Exact Match',44.5),(5,'Natural Questions','Exact Match',41.5),(3,'TriviaQA','Exact Match',55.2),(4,'TriviaQA','Exact Match',56.8),(5,'TriviaQA','Exact Match',57.9),
+(6,'STS benchmark','Spearman',77.03),(7,'STS benchmark','Spearman',79.23),(8,'STS benchmark','Spearman',68.03),(9,'STS benchmark','Spearman',74.92);
